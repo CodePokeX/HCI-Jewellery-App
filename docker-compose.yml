@@ -1,0 +1,65 @@
+services:
+  frontend:
+    build: ./frontend
+    container_name: hci_frontend
+    env_file:
+      - .env
+    volumes:
+      - ./frontend:/app
+      - /app/node_modules
+    ports:
+      - "${FRONTEND_PORT}:5173"
+    environment:
+      - CHOKIDAR_USEPOLLING=true
+    depends_on:
+      - backend
+
+  backend:
+    build: ./backend
+    container_name: hci_backend
+    env_file:
+      - .env
+    volumes:
+      - ./backend:/app
+      - /app/node_modules
+    ports:
+      - "${BACKEND_PORT}:5000"
+    depends_on:
+      - db
+
+  db:
+    image: postgres:16
+    container_name: hci_db
+    env_file:
+      - .env
+    environment:
+      POSTGRES_USER: ${POSTGRES_USER}
+      POSTGRES_PASSWORD: ${POSTGRES_PASSWORD}
+      POSTGRES_DB: ${POSTGRES_DB}
+    volumes:
+      - ./postgres/init.sql:/docker-entrypoint-initdb.d/init.sql
+      - pgdata:/var/lib/postgresql/data
+    ports:
+      - "${POSTGRES_PORT}:5432"
+
+  nginx:
+    build: ./nginx
+    container_name: hci_nginx
+    ports:
+      - "${NGINX_PORT}:80"
+    depends_on:
+      - frontend
+      - backend
+
+  jstools:
+    build: ./jstools
+    container_name: hci_jstools
+    env_file:
+      - .env
+    volumes:
+      - ./frontend:/frontend
+      - ./backend:/backend
+    tty: true
+
+volumes:
+  pgdata:
