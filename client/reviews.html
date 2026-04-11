@@ -1,0 +1,307 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Customer Reviews | TAAVINI</title>
+  <link rel="stylesheet" href="css/variables.css">
+  <link rel="stylesheet" href="css/reset.css">
+  <link rel="stylesheet" href="css/main.css">
+  <link rel="stylesheet" href="css/reviews-page.css">
+  <link rel="stylesheet" href="css/animations.css">
+  <link rel="stylesheet" href="css/responsive.css">
+</head>
+<body>
+
+  <div class="topbar">
+    <span class="topbar__left">IN / INR</span>
+    <div class="topbar__center">
+      <span class="topbar__ticker" id="ticker">FREE DELIVERY OVER ₹5,000</span>
+    </div>
+    <nav class="topbar__right">
+      <a href="reviews.html">REVIEWS</a>
+      <a href="journal.html">JOURNAL</a>
+      <a href="about.html">ABOUT</a>
+    </nav>
+  </div>
+
+  <header class="site-header" id="siteHeader">
+    <button class="nav-toggle" id="navToggle" aria-label="Open menu">
+      <span></span><span></span><span></span>
+    </button>
+    <a class="logo" href="index.html">TAAVINI</a>
+    <div class="header-icons">
+      <button class="icon-btn" id="searchBtn" aria-label="Search">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><circle cx="11" cy="11" r="8"></circle><line x1="21" y1="21" x2="16.65" y2="16.65"></line></svg>
+      </button>
+      <a class="icon-btn" href="login.html" aria-label="Account">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M20 21v-2a4 4 0 0 0-4-4H8a4 4 0 0 0-4 4v2"></path><circle cx="12" cy="7" r="4"></circle></svg>
+      </a>
+      <a class="icon-btn" href="wishlist.html" aria-label="Wishlist">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M20.84 4.61a5.5 5.5 0 0 0-7.78 0L12 5.67l-1.06-1.06a5.5 5.5 0 0 0-7.78 7.78l1.06 1.06L12 21.23l8.84-8.84 1.06-1.06a5.5 5.5 0 0 0 0-7.78z"></path></svg>
+        <span class="badge" id="wishlistBadge">0</span>
+      </a>
+      <a class="icon-btn" href="cart.html" aria-label="Cart">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M6 2L3 6v14a2 2 0 0 0 2 2h14a2 2 0 0 0 2-2V6l-3-4Z"></path><path d="M3 6h18"></path><path d="M16 10a4 4 0 0 1-8 0"></path></svg>
+        <span class="badge" id="cartBadge">0</span>
+      </a>
+    </div>
+  </header>
+
+  <nav class="mega-menu" id="megaMenu" aria-hidden="true">
+    <button class="mega-menu__close" id="menuClose">✕</button>
+    <div class="mega-menu__inner">
+      <div class="mega-menu__grid">
+        <div class="mega-menu__col">
+          <h4>SILVER JEWELLERY</h4>
+          <ul>
+            <li><a href="shop.html?cat=silver-jewellery&sub=baby-kada">Baby Kada</a></li>
+            <li><a href="shop.html?cat=silver-jewellery&sub=bangles">Bangles</a></li>
+            <li><a href="shop.html?cat=silver-jewellery&sub=bracelets">Bracelets</a></li>
+            <li><a href="shop.html?cat=silver-jewellery&sub=chains">Chains</a></li>
+            <li><a href="shop.html?cat=silver-jewellery&sub=earrings">Earrings</a></li>
+            <li><a href="shop.html?cat=silver-jewellery&sub=mangalsutra">Mangalsutra</a></li>
+            <li><a href="shop.html?cat=silver-jewellery&sub=necklace">Necklace</a></li>
+            <li><a href="shop.html?cat=silver-jewellery&sub=payal">Payal (Anklets)</a></li>
+          </ul>
+        </div>
+        <div class="mega-menu__col">
+          <h4>SILVERWARE</h4>
+          <ul>
+            <li><a href="shop.html?cat=silverware&sub=bottles">Silver Bottles</a></li>
+            <li><a href="shop.html?cat=silverware&sub=bowls">Silver Bowls</a></li>
+            <li><a href="shop.html?cat=silverware&sub=utensils">Silver Utensils</a></li>
+          </ul>
+          <h4 style="margin-top: 20px;">POOJA ARTICLES</h4>
+          <ul>
+            <li><a href="shop.html?cat=pooja-articles&sub=aarti-thali">Aarti Thali</a></li>
+            <li><a href="shop.html?cat=pooja-articles&sub=ghanti">Ghanti</a></li>
+            <li><a href="shop.html?cat=pooja-articles&sub=idols">Idols</a></li>
+          </ul>
+        </div>
+        <div class="mega-menu__col">
+          <h4>COLLECTIONS</h4>
+          <ul>
+            <li><a href="shop.html?occ=wedding">Wedding</a></li>
+            <li><a href="shop.html?occ=festive">Festive</a></li>
+            <li><a href="shop.html?occ=baby-gifts">Baby Gifts</a></li>
+            <li><a href="shop.html?occ=pooja-essentials">Pooja Essentials</a></li>
+            <li><a href="shop.html?badge=BESTSELLER">Best Sellers</a></li>
+            <li><a href="shop.html?badge=NEW">New Arrivals</a></li>
+          </ul>
+        </div>
+      </div>
+      <div class="mega-menu__feature">
+        <img src="./TAAVINI - Website/Catalogue/1. Silver Jewellery/Necklace/edited necklace 2.jpg" alt="Featured collection">
+      </div>
+    </div>
+  </nav>
+
+  <div class="search-overlay" id="searchOverlay" aria-hidden="true">
+    <button class="search-overlay__close" id="searchClose">✕</button>
+    <div class="search-overlay__inner">
+      <input type="text" id="searchInput" placeholder="Search jewellery..." autocomplete="off">
+      <div class="search-results" id="searchResults"></div>
+    </div>
+  </div>
+
+  <main>
+    <div class="breadcrumb" style="padding: var(--s6) var(--gutter);">
+      <a href="index.html">Home</a> / <span>Reviews</span>
+    </div>
+
+    <section class="reviews-hero">
+      <p class="reviews-hero__score">★★★★★ 4.9 / 5</p>
+      <h1 class="reviews-hero__title">What our customers say</h1>
+      <p class="reviews-hero__sub">Thousands of verified buyers across India share how TAAVINI silver and pooja pieces fit into weddings, festivals, and everyday rituals. Below is a sample of recent feedback—names and dates are illustrative for this demo.</p>
+    </section>
+
+    <section class="reviews-page-grid" style="background: var(--ivory); padding-top: var(--s8); padding-bottom: var(--s20); margin-top: 0;">
+      <div class="review-card reveal-up">
+        <div class="review-card__product">Temple necklace set</div>
+        <div class="review-card__stars">★★★★★</div>
+        <div class="review-card__name">Ananya R.</div>
+        <div class="review-card__date">2 Apr 2026</div>
+        <div class="review-card__text">“Wore it for my engagement lunch—the polish is mirror-bright and the clasp feels secure. Several relatives asked where it was from.”</div>
+      </div>
+      <div class="review-card reveal-up">
+        <div class="review-card__product">Silver kada (baby)</div>
+        <div class="review-card__stars">★★★★★</div>
+        <div class="review-card__name">Vikram S.</div>
+        <div class="review-card__date">28 Mar 2026</div>
+        <div class="review-card__text">“Ordered for my niece’s naamkaran. Engraving was centred and legible. Packaging looked gift-ready without extra wrapping.”</div>
+      </div>
+      <div class="review-card reveal-up">
+        <div class="review-card__product">Aarti thali</div>
+        <div class="review-card__stars">★★★★☆</div>
+        <div class="review-card__name">Meera P.</div>
+        <div class="review-card__date">22 Mar 2026</div>
+        <div class="review-card__text">“Heavy enough to feel premium on the altar. Would love slightly deeper wells for longer poojas, but finish is excellent.”</div>
+      </div>
+      <div class="review-card reveal-up">
+        <div class="review-card__product">Chain & pendant</div>
+        <div class="review-card__stars">★★★★★</div>
+        <div class="review-card__name">Sarah M.</div>
+        <div class="review-card__date">14 Feb 2026</div>
+        <div class="review-card__text">“Absolutely stunning! The quality is even better than expected. The packaging was beautiful too.”</div>
+      </div>
+      <div class="review-card reveal-up">
+        <div class="review-card__product">Mangalsutra (silver)</div>
+        <div class="review-card__stars">★★★★★</div>
+        <div class="review-card__name">Kavitha D.</div>
+        <div class="review-card__date">8 Mar 2026</div>
+        <div class="review-card__text">“Lightweight for daily wear but still looks substantial in photos. Black beads are evenly strung—no gaps.”</div>
+      </div>
+      <div class="review-card reveal-up">
+        <div class="review-card__product">Payal pair</div>
+        <div class="review-card__stars">★★★★★</div>
+        <div class="review-card__name">James L.</div>
+        <div class="review-card__date">28 Jan 2026</div>
+        <div class="review-card__text">“Bought this as a gift for my wife and she loves it. The engraving was a nice touch.”</div>
+      </div>
+      <div class="review-card reveal-up">
+        <div class="review-card__product">Silver bowl set</div>
+        <div class="review-card__stars">★★★★★</div>
+        <div class="review-card__name">Rahul T.</div>
+        <div class="review-card__date">15 Jan 2026</div>
+        <div class="review-card__text">“Using them for prasad on Sundays. No tarnish spots after a month with the care routine suggested on the site.”</div>
+      </div>
+      <div class="review-card reveal-up">
+        <div class="review-card__product">Stud earrings</div>
+        <div class="review-card__stars">★★★★★</div>
+        <div class="review-card__name">Priya K.</div>
+        <div class="review-card__date">10 Jan 2026</div>
+        <div class="review-card__text">“Elegant and timeless. I wear it every day and it still looks brand new.”</div>
+      </div>
+      <div class="review-card reveal-up">
+        <div class="review-card__product">Ghanti (puja bell)</div>
+        <div class="review-card__stars">★★★★★</div>
+        <div class="review-card__name">Arjun N.</div>
+        <div class="review-card__date">4 Jan 2026</div>
+        <div class="review-card__text">“Clear, long sustain—exactly what we wanted for evening aarti. Arrived with foam inserts; no dents.”</div>
+      </div>
+      <div class="review-card reveal-up">
+        <div class="review-card__product">Bracelet stack</div>
+        <div class="review-card__stars">★★★★☆</div>
+        <div class="review-card__name">Leah W.</div>
+        <div class="review-card__date">19 Dec 2025</div>
+        <div class="review-card__text">“Lovely weight and sound. One cuff was slightly oval—customer care offered an exchange within a day.”</div>
+      </div>
+      <div class="review-card reveal-up">
+        <div class="review-card__product">Idol (silver plated)</div>
+        <div class="review-card__stars">★★★★★</div>
+        <div class="review-card__name">Deepa I.</div>
+        <div class="review-card__date">11 Dec 2025</div>
+        <div class="review-card__text">“Face detailing is crisp. Sits perfectly on our small home mandir shelf.”</div>
+      </div>
+      <div class="review-card reveal-up">
+        <div class="review-card__product">Silver bottle</div>
+        <div class="review-card__stars">★★★★★</div>
+        <div class="review-card__name">Omar H.</div>
+        <div class="review-card__date">29 Nov 2025</div>
+        <div class="review-card__text">“Gift for parents. Cap threads smoothly and there is no metallic taste after rinsing as advised.”</div>
+      </div>
+      <div class="review-card reveal-up">
+        <div class="review-card__product">Choker necklace</div>
+        <div class="review-card__stars">★★★★★</div>
+        <div class="review-card__name">Nisha G.</div>
+        <div class="review-card__date">7 Nov 2025</div>
+        <div class="review-card__text">“Sat beautifully with a saree for Diwali. Adjustable links made sizing easy without a trip to the jeweller.”</div>
+      </div>
+      <div class="review-card reveal-up">
+        <div class="review-card__product">Toe rings (pair)</div>
+        <div class="review-card__stars">★★★★★</div>
+        <div class="review-card__name">Fatima Z.</div>
+        <div class="review-card__date">21 Oct 2025</div>
+        <div class="review-card__text">“Comfortable all day—edges are smoothed properly. Second order from TAAVINI and consistency is there.”</div>
+      </div>
+      <div class="review-card reveal-up">
+        <div class="review-card__product">Bangle set (3)</div>
+        <div class="review-card__stars">★★★★☆</div>
+        <div class="review-card__name">Chris B.</div>
+        <div class="review-card__date">3 Oct 2025</div>
+        <div class="review-card__text">“Partner loved the set. Sizing chart was accurate; one bangle runs a hair loose but still wearable.”</div>
+      </div>
+      <div class="review-card reveal-up">
+        <div class="review-card__product">Return experience</div>
+        <div class="review-card__stars">★★★★★</div>
+        <div class="review-card__name">Sunita V.</div>
+        <div class="review-card__date">15 Sep 2025</div>
+        <div class="review-card__text">“Had to return for a larger ring size—pickup was prompt and refund hit in five working days. Will shop again.”</div>
+      </div>
+    </section>
+
+    <section style="text-align: center; padding: var(--s12) var(--gutter) var(--s20);">
+      <a class="btn-primary" href="shop.html">Shop the collection</a>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="footer__newsletter">
+      <div class="footer__newsletter-left">
+        <h3>STAY IN THE KNOW</h3>
+        <p>New arrivals, exclusive offers & birthday surprises.</p>
+      </div>
+      <form class="footer__newsletter-form" id="newsletterForm">
+        <input type="email" placeholder="Enter your email address" required>
+        <button type="submit" class="btn-primary">SUBSCRIBE</button>
+      </form>
+      <div class="footer__social">
+        <p class="eyebrow">GET SOCIAL</p>
+        <div class="footer__social-icons">
+          <a href="#">IG</a>
+          <a href="#">PN</a>
+          <a href="#">FB</a>
+          <a href="#">TK</a>
+        </div>
+      </div>
+    </div>
+    <div class="footer__main">
+      <div class="footer__col">
+        <h4>CUSTOMER SERVICE</h4>
+        <ul>
+          <li><a href="orders.html">Your orders</a></li>
+          <li><a href="#">Delivery</a></li>
+          <li><a href="#">Returns</a></li>
+          <li><a href="#">Contact Us</a></li>
+        </ul>
+      </div>
+      <div class="footer__col">
+        <h4>SHOP</h4>
+        <ul>
+          <li><a href="shop.html?cat=silver-jewellery">Silver Jewellery</a></li>
+          <li><a href="shop.html">View All</a></li>
+        </ul>
+      </div>
+      <div class="footer__col">
+        <h4>ABOUT US</h4>
+        <ul>
+          <li><a href="about.html">Our Story</a></li>
+          <li><a href="journal.html">Journal</a></li>
+        </ul>
+      </div>
+      <div class="footer__col">
+        <h4>HERE TO HELP</h4>
+        <ul>
+          <li><a href="reviews.html">Reviews</a></li>
+          <li><a href="#">Jewellery Care</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer__bottom">
+      <p>© 2026 TAAVINI. All rights reserved.</p>
+      <div class="footer__payments">
+        <span>VISA</span> | <span>MC</span> | <span>AMEX</span> | <span>UPI</span>
+      </div>
+      <nav>
+        <a href="#">Privacy</a>
+        <a href="#">Terms</a>
+        <a href="#">Cookies</a>
+      </nav>
+    </div>
+  </footer>
+
+  <script type="module" src="js/app.js"></script>
+  <script src="js/animations.js"></script>
+</body>
+</html>

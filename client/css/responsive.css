@@ -1,0 +1,147 @@
+/* RESPONSIVE STYLES */
+
+@media (max-width: 1024px) {
+  :root {
+    --gutter: 24px;
+  }
+  
+  .hero {
+    grid-template-columns: 1fr;
+  }
+  
+  .hero__panel--right {
+    order: -1;
+    min-height: 50vh;
+  }
+  
+  .hero__panel--left {
+    min-height: 50vh;
+  }
+  
+  .carousel .product-card {
+    flex: 0 0 calc(50% - 2px);
+  }
+
+  .carousel .product-card__price {
+    font-size: var(--t-md);
+  }
+  
+  .product-grid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+  
+  .pdp {
+    grid-template-columns: 1fr;
+  }
+  
+  .pdp__gallery {
+    padding-right: 0;
+    margin-bottom: var(--s8);
+  }
+  
+  .pdp__info {
+    padding: 0;
+    position: static;
+    max-height: none;
+  }
+  
+  .cart-container {
+    grid-template-columns: 1fr;
+  }
+  
+  .footer__newsletter {
+    grid-template-columns: 1fr;
+    text-align: center;
+  }
+  
+  .footer__social {
+    text-align: center;
+  }
+  
+  .footer__social-icons {
+    justify-content: center;
+  }
+  
+  .footer__main {
+    grid-template-columns: repeat(2, 1fr);
+  }
+
+  .reviews-grid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+}
+
+@media (max-width: 768px) {
+  .category-strip {
+    display: flex;
+    overflow-x: auto;
+    gap: var(--s4);
+    padding-bottom: var(--s4);
+    scrollbar-width: none;
+  }
+  
+  .category-strip::-webkit-scrollbar {
+    display: none;
+  }
+  
+  .category-tile {
+    min-width: 200px;
+  }
+  
+  .editorial {
+    grid-template-columns: 1fr;
+  }
+  
+  .editorial--img-right .editorial__text {
+    order: -1;
+  }
+  
+  .collection-feature {
+    grid-template-columns: 1fr;
+  }
+  
+  .as-seen-on {
+    grid-template-columns: 1fr;
+  }
+  
+  .journal-grid {
+    grid-template-columns: 1fr;
+  }
+  
+  .reviews-grid {
+    grid-template-columns: 1fr;
+  }
+  
+  .footer__main {
+    grid-template-columns: 1fr;
+  }
+  
+  .footer__bottom {
+    flex-direction: column;
+    gap: var(--s4);
+    text-align: center;
+  }
+}
+
+@media (max-width: 480px) {
+  .carousel .product-card {
+    flex: 0 0 85%;
+  }
+  
+  .product-grid {
+    grid-template-columns: repeat(2, 1fr);
+    padding: var(--s4);
+  }
+  
+  .logo {
+    font-size: var(--t-lg);
+  }
+  
+  .header-icons {
+    gap: var(--s3);
+  }
+  
+  .topbar__left, .topbar__right {
+    display: none;
+  }
+}

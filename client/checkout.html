@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Checkout | TAAVINI</title>
+  <link rel="stylesheet" href="css/variables.css">
+  <link rel="stylesheet" href="css/reset.css">
+  <link rel="stylesheet" href="css/main.css">
+  <link rel="stylesheet" href="css/checkout.css">
+  <link rel="stylesheet" href="css/animations.css">
+  <link rel="stylesheet" href="css/responsive.css">
+</head>
+<body class="checkout-page">
+
+  <div class="topbar">
+    <span class="topbar__left">IN / INR</span>
+    <div class="topbar__center">
+      <span class="topbar__ticker" id="ticker">FREE DELIVERY OVER ₹5,000</span>
+    </div>
+    <nav class="topbar__right">
+      <a href="journal.html">JOURNAL</a>
+      <a href="about.html">ABOUT</a>
+    </nav>
+  </div>
+
+  <header class="checkout-header">
+    <a class="checkout-header__logo" href="index.html">TAAVINI</a>
+    <div class="checkout-header__secure">
+      <span aria-hidden="true">🔒</span>
+      <span>Secure checkout</span>
+    </div>
+  </header>
+
+  <ol class="checkout-steps" id="checkoutSteps" aria-label="Checkout progress">
+    <li class="checkout-step" data-step-li="1">Bag</li>
+    <li class="checkout-step" data-step-li="2">Delivery</li>
+    <li class="checkout-step" data-step-li="3">Payment</li>
+    <li class="checkout-step" data-step-li="4">Confirmation</li>
+  </ol>
+
+  <div class="checkout-layout">
+    <div class="checkout-main" id="checkoutMain">
+      <!-- Filled by checkout.js -->
+    </div>
+    <aside class="checkout-aside" id="checkoutAside">
+      <!-- Order summary -->
+    </aside>
+  </div>
+
+  <footer class="footer" style="margin-top: var(--s20);">
+    <div class="footer__bottom" style="border: none; padding: var(--s8) var(--gutter);">
+      <p>© 2026 TAAVINI. Need help? <a href="#">Contact us</a></p>
+    </div>
+  </footer>
+
+  <script src="https://checkout.razorpay.com/v1/checkout.js"></script>
+  <script type="module" src="js/app.js"></script>
+  <script type="module" src="js/checkout.js"></script>
+</body>
+</html>

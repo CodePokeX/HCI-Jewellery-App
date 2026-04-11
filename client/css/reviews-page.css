@@ -1,0 +1,93 @@
+/* Standalone customer reviews page */
+.reviews-hero {
+  max-width: var(--max-w);
+  margin: 0 auto;
+  padding: var(--s12) var(--gutter) var(--s10);
+  text-align: center;
+}
+
+.reviews-hero__score {
+  font-family: var(--serif);
+  font-size: var(--t-3xl);
+  color: var(--gold);
+  letter-spacing: 0.06em;
+  margin-bottom: var(--s2);
+}
+
+.reviews-hero__title {
+  font-family: var(--serif);
+  font-size: var(--t-2xl);
+  text-transform: uppercase;
+  letter-spacing: 0.1em;
+  color: var(--navy);
+  margin: 0 0 var(--s4);
+}
+
+.reviews-hero__sub {
+  font-size: var(--t-sm);
+  color: var(--text-mid);
+  max-width: 520px;
+  margin: 0 auto;
+  line-height: 1.6;
+}
+
+.reviews-page-grid {
+  max-width: var(--max-w);
+  margin: 0 auto;
+  padding: 0 var(--gutter) var(--s20);
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: var(--s6);
+}
+
+@media (max-width: 900px) {
+  .reviews-page-grid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+}
+
+@media (max-width: 520px) {
+  .reviews-page-grid {
+    grid-template-columns: 1fr;
+  }
+}
+
+.reviews-page-grid .review-card {
+  margin: 0;
+}
+
+.review-card {
+  padding: var(--s6);
+  background: var(--ivory-alt);
+}
+
+.review-card__stars {
+  color: var(--gold);
+  margin-bottom: var(--s2);
+}
+
+.review-card__name {
+  font-weight: 600;
+  font-size: var(--t-sm);
+  margin-bottom: var(--s1);
+}
+
+.review-card__date {
+  font-size: 10px;
+  color: var(--text-light);
+  margin-bottom: var(--s4);
+}
+
+.review-card__text {
+  font-size: var(--t-sm);
+  line-height: 1.5;
+  color: var(--text-mid);
+}
+
+.review-card__product {
+  font-size: 10px;
+  letter-spacing: 0.12em;
+  text-transform: uppercase;
+  color: var(--gold);
+  margin-bottom: var(--s2);
+}

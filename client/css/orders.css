@@ -1,0 +1,235 @@
+/* Orders — account-style list (Amazon-inspired, TAAVINI tokens) */
+.orders-page {
+  max-width: 960px;
+  margin: 0 auto;
+  padding: var(--s12) var(--gutter) var(--s20);
+}
+
+.orders-page__title {
+  font-family: var(--serif);
+  font-size: var(--t-2xl);
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  color: var(--navy);
+  margin: 0 0 var(--s2);
+}
+
+.orders-page__sub {
+  font-size: var(--t-sm);
+  color: var(--text-mid);
+  margin: 0 0 var(--s10);
+}
+
+.orders-empty {
+  text-align: center;
+  padding: var(--s20) var(--gutter);
+  background: var(--ivory-alt);
+  border: 1px solid var(--border);
+}
+
+.orders-empty p {
+  margin: 0 0 var(--s8);
+  color: var(--text-mid);
+  font-size: var(--t-sm);
+}
+
+.order-card {
+  border: 1px solid var(--border);
+  background: var(--white);
+  margin-bottom: var(--s8);
+  box-shadow: 0 1px 3px rgba(15, 31, 61, 0.06);
+}
+
+.order-card__head {
+  display: flex;
+  flex-wrap: wrap;
+  gap: var(--s6);
+  align-items: flex-start;
+  justify-content: space-between;
+  padding: var(--s4) var(--s6);
+  background: var(--ivory-alt);
+  border-bottom: 1px solid var(--border);
+  font-size: var(--t-xs);
+  letter-spacing: 0.06em;
+  text-transform: uppercase;
+  color: var(--text-mid);
+}
+
+.order-card__head strong {
+  color: var(--navy);
+  display: block;
+  font-size: var(--t-sm);
+  letter-spacing: 0.04em;
+}
+
+.order-card__status-row {
+  padding: var(--s5) var(--s6);
+  border-bottom: 1px solid var(--border);
+}
+
+.order-card__status-label {
+  font-size: var(--t-sm);
+  font-weight: 600;
+  color: var(--navy);
+  margin-bottom: var(--s4);
+}
+
+.order-card__track {
+  display: flex;
+  flex-wrap: wrap;
+  gap: var(--s2);
+  align-items: center;
+  list-style: none;
+  margin: 0;
+  padding: 0;
+}
+
+.order-card__track li {
+  display: flex;
+  align-items: center;
+  gap: var(--s2);
+  font-size: 10px;
+  text-transform: uppercase;
+  letter-spacing: 0.08em;
+  color: var(--text-light);
+}
+
+.order-card__track li.is-done {
+  color: var(--navy);
+  font-weight: 600;
+}
+
+.order-card__track li:not(:last-child)::after {
+  content: "·";
+  margin-left: var(--s3);
+  color: var(--border);
+  font-weight: 400;
+}
+
+.order-card__body {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: var(--s6);
+  padding: var(--s6);
+}
+
+@media (min-width: 720px) {
+  .order-card__body {
+    grid-template-columns: 1fr 220px;
+  }
+}
+
+.order-card__items {
+  display: flex;
+  flex-direction: column;
+  gap: var(--s4);
+}
+
+.order-line {
+  display: flex;
+  gap: var(--s4);
+  align-items: flex-start;
+  text-decoration: none;
+  color: inherit;
+  padding: var(--s3);
+  border: 1px solid transparent;
+  transition: var(--fast);
+}
+
+.order-line:hover {
+  border-color: var(--border);
+  background: var(--ivory-alt);
+}
+
+.order-line__img {
+  width: 72px;
+  height: 72px;
+  object-fit: cover;
+  flex-shrink: 0;
+  background: var(--ivory-alt);
+}
+
+.order-line__detail {
+  flex: 1;
+  min-width: 0;
+}
+
+.order-line__name {
+  font-size: var(--t-sm);
+  font-weight: 600;
+  color: var(--navy);
+  margin: 0 0 var(--s1);
+}
+
+.order-line__meta {
+  font-size: var(--t-xs);
+  color: var(--text-mid);
+  margin: 0;
+}
+
+.order-card__side {
+  font-size: var(--t-xs);
+  color: var(--text-mid);
+  line-height: 1.6;
+  padding-top: var(--s2);
+  border-top: 1px solid var(--border);
+}
+
+@media (min-width: 720px) {
+  .order-card__side {
+    border-top: none;
+    padding-top: 0;
+    border-left: 1px solid var(--border);
+    padding-left: var(--s6);
+  }
+}
+
+.order-card__side h4 {
+  font-family: var(--sans);
+  font-size: var(--t-xs);
+  letter-spacing: 0.12em;
+  text-transform: uppercase;
+  color: var(--navy);
+  margin: 0 0 var(--s3);
+}
+
+.order-card__total {
+  margin-top: var(--s4);
+  padding-top: var(--s4);
+  border-top: 1px solid var(--border);
+  display: flex;
+  justify-content: space-between;
+  font-size: var(--t-sm);
+  font-weight: 600;
+  color: var(--navy);
+}
+
+.badge-order {
+  display: inline-block;
+  padding: var(--s1) var(--s3);
+  font-size: 10px;
+  letter-spacing: 0.1em;
+  text-transform: uppercase;
+  border: 1px solid var(--border);
+}
+
+.badge-order--paid {
+  border-color: var(--gold);
+  color: var(--navy);
+  background: rgba(212, 175, 55, 0.12);
+}
+
+.badge-order--pending {
+  color: var(--text-mid);
+}
+
+.badge-order--failed {
+  border-color: #c44;
+  color: #a33;
+}
+
+.orders-login-hint {
+  font-size: var(--t-sm);
+  color: var(--text-mid);
+  margin-top: var(--s6);
+}

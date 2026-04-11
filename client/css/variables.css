@@ -1,0 +1,48 @@
+:root {
+  /* Colors */
+  --ivory:        #FAF8F5;
+  --ivory-alt:    #F0EDE8;
+  --navy:         #0F1F3D;
+  --navy-hover:   #1A2F50;
+  --gold:         #C9A84C;
+  --gold-light:   #E8D5A3;
+  --text-dark:    #1A1A2E;
+  --text-mid:     #5C5C6E;
+  --text-light:   #9A9AAF;
+  --sale-red:     #C0392B;
+  --white:        #FFFFFF;
+  --border:       #E8E4DE;
+  
+  /* Fonts */
+  --serif:   'Cormorant Garamond', Georgia, serif;
+  --sans:    'Montserrat', 'Helvetica Neue', sans-serif;
+  --script:  'Dancing Script', cursive;
+  
+  /* Type scale */
+  --t-xs:   0.625rem;
+  --t-sm:   0.75rem;
+  --t-base: 0.875rem;
+  --t-md:   1rem;
+  --t-lg:   1.25rem;
+  --t-xl:   1.5rem;
+  --t-2xl:  2rem;
+  --t-3xl:  2.75rem;
+  --t-4xl:  3.5rem;
+  --t-hero: clamp(2.2rem, 5.5vw, 4.5rem);
+  
+  /* Spacing */
+  --s1: 4px;   --s2: 8px;   --s3: 12px;  --s4: 16px;
+  --s5: 20px;  --s6: 24px;  --s8: 32px;  --s10: 40px;
+  --s12: 48px; --s16: 64px; --s20: 80px; --s24: 96px;
+  
+  /* Layout */
+  --max-w:        1320px;
+  --header-h:     72px;
+  --topbar-h:     36px;
+  --gutter:       clamp(16px, 4vw, 48px);
+  
+  /* Transitions */
+  --fast:   150ms ease;
+  --base:   300ms ease;
+  --slow:   550ms cubic-bezier(0.25, 0.46, 0.45, 0.94);
+}

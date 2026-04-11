@@ -1,0 +1,60 @@
+@keyframes revealUp {
+  from { opacity: 0; transform: translateY(30px); }
+  to { opacity: 1; transform: translateY(0); }
+}
+
+@keyframes revealFade {
+  from { opacity: 0; }
+  to { opacity: 1; }
+}
+
+@keyframes revealLeft {
+  from { opacity: 0; transform: translateX(-50px); }
+  to { opacity: 1; transform: translateX(0); }
+}
+
+@keyframes revealRight {
+  from { opacity: 0; transform: translateX(50px); }
+  to { opacity: 1; transform: translateX(0); }
+}
+
+.reveal-up { opacity: 0; }
+.reveal-fade { opacity: 0; }
+.reveal-left { opacity: 0; }
+.reveal-right { opacity: 0; }
+
+.reveal-split {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+}
+
+.reveal-split.active .reveal-left {
+  animation: revealLeft 1000ms cubic-bezier(0.25, 0.46, 0.45, 0.94) forwards;
+}
+
+.reveal-split.active .reveal-right {
+  animation: revealRight 1000ms cubic-bezier(0.25, 0.46, 0.45, 0.94) forwards;
+}
+
+@keyframes float {
+  0%, 100% { transform: translateY(0); }
+  50% { transform: translateY(-16px); }
+}
+
+.float-anim {
+  animation: float 4s ease-in-out infinite;
+}
+
+.stagger-children > * {
+  opacity: 0;
+}
+
+.stagger-children.active > *:nth-child(1) { animation: revealUp 800ms 100ms forwards; }
+.stagger-children.active > *:nth-child(2) { animation: revealUp 800ms 200ms forwards; }
+.stagger-children.active > *:nth-child(3) { animation: revealUp 800ms 300ms forwards; }
+.stagger-children.active > *:nth-child(4) { animation: revealUp 800ms 400ms forwards; }
+.stagger-children.active > *:nth-child(5) { animation: revealUp 800ms 500ms forwards; }
+.stagger-children.active > *:nth-child(6) { animation: revealUp 800ms 600ms forwards; }
+.stagger-children.active > *:nth-child(7) { animation: revealUp 800ms 700ms forwards; }
+.stagger-children.active > *:nth-child(8) { animation: revealUp 800ms 800ms forwards; }
+.stagger-children.active > *:nth-child(9) { animation: revealUp 800ms 900ms forwards; }
